@@ -1,0 +1,31 @@
+.seccion-caracteristicas {
+  padding: 5px 0;
+}
+
+.seccion-caracteristicas h2 {
+  text-align: center;
+  font-size: 28px;
+}
+
+.contenedor-caracteristicas {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.tarjeta-caracteristica {
+  width: 400px;
+  text-align: center;
+}
+
+.tarjeta-caracteristica img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 0;
+}
+
+.tarjeta-caracteristica h3 {
+  font-size: 20px;
+  padding-top: 0;
+}

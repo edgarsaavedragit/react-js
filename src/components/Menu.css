@@ -1,0 +1,41 @@
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: gray;
+  color: white;
+}
+
+.titulo-menu {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.items-menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.items-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 5px 10px;
+}
+
+.items-menu a:hover {
+  background-color: blue;
+  border-radius: 3px;
+}
+
+.items-menu li:last-child a {
+  background-color: blue;
+  border-radius: 3px;
+}
+
+.items-menu li:last-child a:hover {
+  background-color: white;
+  color: black;
+}
